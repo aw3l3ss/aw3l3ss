@@ -17,10 +17,3 @@
  
 **Lab tools:** oscilloscope · logic analyzer · 3D printer · 3D scanner
  
-### 📊 GitHub stats
- 
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=aw3l3ss&show_icons=true&hide_border=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aw3l3ss&layout=compact&hide_border=true" />
-</p>
- 
