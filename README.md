@@ -1,5 +1,4 @@
 <h1 align="center">Hi, I'm Ivan 👋</h1>
-<p align="center">Embedded & Linux developer · F3K RC glider pilot · 3D printing & 3D scanning</p>
  
 ### 🔧 About me
  
