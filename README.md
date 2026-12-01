@@ -12,7 +12,7 @@
 **Automated stand for manufacturing a planar distributed fiber-optic sensor (φ-OTDR / DAS)** — my thesis project.
 
 <p align="center">
-  <img src="stand.png" width="420" alt="Fiber-laying stand" />
+  <img src="animaciya_bez_teksta.gif" width="420" alt="Fiber-laying stand" />
 </p>
 
 - ⚙️ CNC stand that lays optical fiber in an **Archimedean spiral** on a flat substrate with controlled pitch and tension
